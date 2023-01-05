@@ -7,7 +7,7 @@
 ## Generator Data
 - [Structure](data-structure)
 - [Syntax](data-syntax)
-  - [Cheat Sheet](data-cheat-sheet)
+ - [Cheat Sheet](data-cheat-sheet)
 
 ## API Reference
 - [Generator](reference-generator)
